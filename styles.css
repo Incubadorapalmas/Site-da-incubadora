@@ -244,7 +244,10 @@ section {
     left: 0;
 }
 
-/* Startups */
+/* =========================================
+   STARTUPS
+   ========================================= */
+
 .startup-container {
     display: grid;
     gap: 1.5rem;
@@ -253,6 +256,11 @@ section {
 }
 
 .startup-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: left;
     box-sizing: border-box;
     min-width: 0;
     height: 100%;
@@ -260,19 +268,28 @@ section {
 }
 
 .startup-card h3 {
-    font-size: 1.25rem;
+    margin-top: 0;
     margin-bottom: 1rem;
+    font-size: 1.25rem;
+    color: #2d5016;
 }
 
 .startup-card p {
+    margin: 0.5rem 0;
+    color: #444;
+    line-height: 1.5;
     font-size: 0.95rem;
 }
 
-.startup-card strong { color: #333; }
+.startup-card strong {
+    color: #333;
+}
+
 .startup-card a {
     color: #4a7c3f;
     text-decoration: none;
 }
+
 .startup-card a:hover {
     text-decoration: underline;
     color: #1e3a0f;
@@ -295,6 +312,8 @@ section {
     padding-bottom: 0.4rem;
 }
 
+/* Grupo de pré-incubadas */
+
 .startup-group.pre-incubated {
     background: #fff7e8;
     border-color: rgba(245, 124, 0, 0.18);
@@ -304,6 +323,7 @@ section {
     color: #bf360c;
     border-color: #ff9800;
 }
+
 
 /* Notícias */
 .news-container {
