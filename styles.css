@@ -690,11 +690,14 @@ footer {
         height: auto;
         margin: 0 auto;
     }
+.startup-container {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
 
-    .programas-container,
-    .startup-container {
-        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    }
+.programas-container {
+    display: flex;
+    flex-wrap: wrap;
+}
 }
 
 @media (max-width: 640px) {
