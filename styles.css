@@ -351,12 +351,14 @@ section {
     color: #444;
     line-height: 1.5;
 }
-
 .news-image {
     width: 100%;
-    height: auto;
+    max-width: 450px;
+    height: 250px;
     object-fit: contain;
     border-radius: 8px;
+    display: block;
+    margin: 10px auto;
 }
 
 /* Editais */
